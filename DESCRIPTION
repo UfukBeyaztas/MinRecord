@@ -1,0 +1,21 @@
+Package: MinRecord
+Type: Package
+Title: Minimum Recording Times for Prediction from Functional Data
+Version: 0.1.0
+Authors@R: person("Ufuk", "Beyaztas", email = "ufuk.beyaztas@marmara.edu.tr",
+    role = c("aut", "cre"), comment = c(ORCID = "0000-0002-5208-4950"))
+Description: Chooses the shortest recording of a functional predictor that
+    keeps a prescribed fraction of the full-record reduction in squared-error
+    prediction risk, or that loses at most a fixed amount of risk. Upper
+    bounds for all candidate durations hold simultaneously. They are obtained
+    from cross-fitted prefix regressions with a guarded Gaussian quantile,
+    from a known Gaussian calibration of the recording, from a finite-sample
+    certificate for Gaussian reporting grids, or from Hoeffding and empirical
+    Bernstein bounds for fixed binary prediction rules. The package also
+    evaluates the short-time limits of the minimum duration and the prediction
+    loss from a short interior gap in a Matern process, and it generates every
+    simulation design used in the accompanying paper.
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 3.6.0)
+Imports: stats, utils
